@@ -1,4 +1,4 @@
-# @swcmb/dsh-session-doctor
+# dsh-session-doctor
 
 修复 DSH 桌面端会话日志（`session.v4.jsonl.zstd`）的 **seq gap** 与 **turn/step 生命周期断裂**，让损坏会话重新加载。
 

@@ -1,0 +1,6 @@
+# 默认只注册工具，不自动改盘。
+# 需要启动时扫描可加 config: { autoScan: true }（只报告，不自动修复）。
+- insert:
+    - id: session-doctor
+      name: '@swcmb/dsh-session-doctor'
+      disabled: false
